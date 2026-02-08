@@ -1,0 +1,129 @@
+/* تنظیم ارتفاع و فلکس برای footer پایین */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+main {
+    flex: 1; /* فضای اصلی رو می‌گیره و footer پایین میمونه */
+    padding: 20px;
+}
+
+header {
+    background-color: #0057b7;
+    color: #fff;
+    padding: 20px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+header a.back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #003f8a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.simulators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sim-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.sim-card:hover {
+    transform: translateY(-5px);
+}
+
+.sim-card img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.sim-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #0057b7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sim-card a:hover {
+    background-color: #003f8a;
+}
+
+.simulator-detail {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.simulator-detail img {
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+.simulator-detail ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+    margin: 15px auto;
+}
+
+.simulator-detail a.download-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #0057b7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.simulator-detail a.download-btn:hover {
+    background-color: #003f8a;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: #fff;
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+    .sim-card {
+        width: 80%;
+    }
+    .simulator-detail img {
+        max-width: 90%;
+    }
+}
